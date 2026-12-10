@@ -67,4 +67,18 @@ Develop the Digital Marketing Strategy, content pillars, promotional concepts, a
 - Week 5: Strategy Integration & Final Presentation
   
 Integrate all research, strategic frameworks, branding elements, and marketing campaigns into a comprehensive final project, refine the recommendations, and prepare the DEPI Graduation Project presentation and final deliverables.
-  
+  # Technologies used
+  Cap Cut
+  canva
+  mailchimp
+  google trends
+  google analytics
+  Gemini pro
+  meta business suite
+  base44
+  # website
+  https://ice-break-brew.base44.app
+  # canva link
+  https://canva.link/jalfrmzkkuv5e4q
+  # google drive
+  https://drive.google.com/drive/folders/1JzuFL3aNUsZ1JXTWKCgtXYP0oZP_5EdF
