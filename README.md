@@ -79,6 +79,6 @@ Integrate all research, strategic frameworks, branding elements, and marketing c
   # website
   https://ice-break-brew.base44.app
   # canva link
-  https://canva.link/jalfrmzkkuv5e4q
+https://canva.link/bmoqmgwbt3dtb1u
   # google drive
   https://drive.google.com/drive/folders/1JzuFL3aNUsZ1JXTWKCgtXYP0oZP_5EdF
